@@ -1,0 +1,24 @@
+// stylelint-disable-next-line scss/dollar-variable-default
+$form-floating-tokens: defaults(
+  (
+    --form-floating-height: calc(3.75rem + (var(--border-width) * 2)),
+    --form-floating-line-height: 1.25,
+    --form-floating-padding-x: calc(var(--btn-input-padding-x) * 1.25),
+    --form-floating-padding-y: 1rem,
+    --form-floating-input-padding-t: 1.625rem,
+    --form-floating-input-padding-b: .625rem,
+    --form-floating-label-height: 1.5em,
+    // Backgrounds for the textarea label's masking pseudo-element. Mirrors
+    // `.form-control` here because the label is a sibling of the control, so it
+    // can't inherit the control's own `--control-bg`/`--control-disabled-bg`.
+    --form-floating-label-bg: var(--btn-input-bg),
+    --form-floating-label-disabled-bg: var(--bg-2),
+    --form-floating-label-opacity: .65,
+    --form-floating-label-transform: scale(.85) translateY(-.5rem) translateX(.15rem),
+    --form-floating-label-disabled-color: var(--fg-3),
+    --form-floating-transition-property: "opacity, transform",
+    --form-floating-transition-duration: .1s,
+    --form-floating-transition-timing: ease-in-out,
+  ),
+  $form-floating-tokens
+);
